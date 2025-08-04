@@ -1,0 +1,23 @@
+# Python & Django
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.env
+*.log
+db.sqlite3
+media/
+staticfiles/
+
+# Visual Studio & C#
+bin/
+obj/
+*.user
+*.suo
+*.exe
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
